@@ -1,26 +1,10 @@
-## 🔗 Live Portfolio
+# Loren Barnhart — Professional Portfolio
 
-These are live examples deployed on Netlify:  
+Independent software builder, author and automotive diagnostic professional.
 
-🌐 **Main Portfolio:**  
-[Your Main Portfolio URL]  
+- [Professional portfolio](https://my-portfolio-rho-lovat.vercel.app/)
+- [ScanRig diagnostic and study project](https://scanrig.vercel.app/)
+- [ScanRig source](https://github.com/Snowman501/scanrig)
+- [Author website](https://lorenbarnhart.vercel.app/)
 
-🌐 **Website Demo:**  
-[Your Other Site URL]  
-
-*(Replace with your actual Netlify URLs once deployed.)*
-
----
-
-## 📬 Contact Me
-
-I’m available for freelance social media content strategy and custom solutions.
-
-**Email:** lorengrowth@gmail.com  
-**Fiverr:** [Your Fiverr Profile URL]  
-
-Let’s make your brand’s content **stand out and connect** with your audience.
-
----
-
-*Portfolio maintained by Loren Barnhart | Mechanic-Tuned Digital Development*
+Selected projects include work in development. For technical writing, documentation or equipment-for-services discussions, contact [Loren](mailto:lb.designstudio.2024@gmail.com).

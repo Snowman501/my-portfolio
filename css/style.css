@@ -3,3 +3,6 @@
 
 /* Keep cross-site navigation available on narrow Android screens. */
 @media(max-width:760px){.nav{flex-wrap:wrap;padding:14px 0;gap:12px}.nav nav{display:flex;width:100%;justify-content:space-between;gap:8px;font-size:13px}.nav nav a:not(.nav-contact){display:inline}.nav-contact{padding:8px 13px}}
+
+/* Keep the additional partnership link visible on small screens. */
+.project-links{display:flex;flex-wrap:wrap;gap:14px 22px}.nav nav{flex-wrap:wrap}@media(max-width:760px){.nav nav{justify-content:flex-start;gap:8px 15px}.nav nav a{white-space:nowrap}}
